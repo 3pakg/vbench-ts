@@ -1,0 +1,16 @@
+{
+  "name": "vbench-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cosine scoring benchmark for small JSONL vector sets.",
+  "author": "3pakg",
+  "license": "MIT",
+  "bin": {
+    "vbench": "./src/cli.ts"
+  },
+  "scripts": {
+    "bench": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
